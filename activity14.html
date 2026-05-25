@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Palindrome in JS</title>
+    </head>
+    <body>
+        <h2>Javascript Palindrome Checker</h2>
+        <script>
+            function palindrome(mystring){
+var string=mystring.replace(/[^A-Z0-9]/ig,"").toLowerCase();
+var reversedstring=string.split('').reverse().join('');
+if(string===reversedstring){
+    document.write("<div>"+mystring+"is a palindrome </div>");
+} else{
+    document.write("<div>"+mystring+"is not a palindrome </div>");
+}
+            }
+            palindrome("Madam!");
+        </script>
+    </body>
+</html>
